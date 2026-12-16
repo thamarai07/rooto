@@ -57,10 +57,10 @@ export default function Footer() {
   // Every delivery area, so each /areas/* page gets a crawlable internal link.
   const footerAreas = AREAS
   const trust = [
-    { icon: Leaf, label: "100% Fresh & Organic" },
-    { icon: Truck, label: "Fast Doorstep Delivery" },
+    { icon: Leaf, label: "Hand-picked Fresh Fruits" },
+    { icon: Truck, label: "Next-Day Doorstep Delivery" },
     { icon: ShieldCheck, label: "Secure Checkout" },
-    { icon: Clock, label: "Easy Returns" },
+    { icon: Clock, label: "Damaged? Free Replacement" },
   ]
 
   return (

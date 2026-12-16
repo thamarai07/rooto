@@ -424,7 +424,7 @@ export function areasBySlugs(slugs: string[]): Area[] {
 // business before surfacing them again.
 export const DELIVERY_INFO = {
   hours: 'Open 24 hours, every day',
-  speed: 'Most orders in about 1 hour; otherwise same day',
+  speed: 'Order before 8 PM for next-day morning delivery, every day', // confirmed by the owner 2026-12-16
   freeAbove: FREE_SHIPPING_THRESHOLD,
   feeBelow: SHIPPING_FEE,
   cod: true,

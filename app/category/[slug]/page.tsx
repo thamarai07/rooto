@@ -21,7 +21,7 @@ const CATEGORIES: Record<string, { title: string; description: string; emoji: st
     bakery: {
         title: 'Bakery & Bread',
         description:
-            'Fresh breads, cakes, buns and bakery items delivered from Rooto. Order online for same-day delivery.',
+            'Fresh breads, cakes, buns and bakery items delivered from Rooto. Order online for home delivery.',
         emoji: '🍞',
     },
     beverages: {

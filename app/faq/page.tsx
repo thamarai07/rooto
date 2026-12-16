@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 }
 
 const faqs = [
-  { q: "How long does delivery take?", a: "Most orders are delivered within 1 hour across our serviceable areas in India." },
+  { q: "How long does delivery take?", a: "Order before 8 PM and we deliver the next morning, every day of the week, across our South Chennai delivery areas." },
   { q: "Is there a delivery charge?", a: "Delivery is FREE on orders above ₹500. For orders below ₹500, a flat ₹50 delivery fee applies." },
   { q: "Do you offer Cash on Delivery (COD)?", a: "Yes! You can pay with cash at your doorstep when your order arrives." },
   { q: "Which areas do you deliver to?", a: "We deliver across South Chennai — Tambaram, Medavakkam, Pallikaranai, Selaiyur, Sembakkam, Velachery, Chromepet and nearby areas. See the full list on our Delivery Areas page (rooto.in/areas)." },

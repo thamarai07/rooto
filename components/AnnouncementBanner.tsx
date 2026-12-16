@@ -1,13 +1,18 @@
 "use client"
 
+import { FREE_SHIPPING_THRESHOLD, SHIPPING_FEE } from "@/lib/pricing"
+
+// Only claims the shop can stand behind: Google Merchant Center and customers
+// compare these with checkout, the shipping settings and the policy pages.
+// No discount codes here unless the code really works at checkout.
 const announcements = [
-    "🌿 Fresh from the farm — delivered to your door every day!",
-    "🎉 Get 10% OFF on your first order — use code ROOTO10 at checkout!",
-    "🚚 Free delivery on orders above ₹499 — shop now!",
-    "🥦 100% organic & naturally grown produce — no chemicals, just freshness!",
-    "🌾 Support local farmers — every purchase makes a difference!",
-    "⏰ Order before 8 PM for next-day morning delivery!",
-    "💚 Same-day delivery available in select areas — check yours today!",
+    "🍎 Fresh, hand-picked fruits delivered to your door across South Chennai",
+    "⏰ Order before 8 PM for next-day morning delivery — every day of the week",
+    `🚚 Free delivery on orders above ₹${FREE_SHIPPING_THRESHOLD} · ₹${SHIPPING_FEE} below that`,
+    "📍 Tambaram, Medavakkam, Pallikaranai, Selaiyur, Velachery & nearby areas",
+    "⚖️ Buy by the kg or by the piece",
+    "💵 Pay cash on delivery or online",
+    "💬 Prefer chatting? Order on WhatsApp: +91 96770 28737",
 ]
 
 export default function AnnouncementBanner() {

@@ -38,7 +38,7 @@ const sections = [
   {
     h: "5. Delivery",
     p: [
-      "We aim to deliver within 1 hour in our serviceable areas. Delivery times are estimates and may vary.",
+      "Orders placed before 8 PM are delivered the next morning in our serviceable areas. Delivery times are estimates and may vary.",
       "Please ensure someone is available to receive the order at the provided address.",
     ],
   },

@@ -51,7 +51,7 @@ export default function OrderSuccessModal({
   const isCod = paymentMethod === "cod"
 
   const steps = [
-    { Icon: Truck, text: "Delivery within 1 hour" },
+    { Icon: Truck, text: "Next-day morning delivery (orders before 8 PM)" },
     { Icon: Bell, text: "You'll get order updates via SMS" },
     { Icon: Package, text: isCod ? "Pay cash at your doorstep" : "Payment received — all set" },
   ]

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function ShippingPage() {
   const cards = [
-    { icon: Clock, title: "Delivery Time", desc: "Orders are delivered within 1 hour across our serviceable areas." },
+    { icon: Clock, title: "Delivery Time", desc: "Order before 8 PM for next-day morning delivery, every day of the week." },
     { icon: IndianRupee, title: "Delivery Charges", desc: "FREE delivery on orders above ₹500. A flat ₹50 fee applies below ₹500." },
     { icon: MapPin, title: "Serviceable Areas", desc: "We deliver across South Chennai — Tambaram, Medavakkam, Pallikaranai, Selaiyur, Velachery and nearby areas. See all delivery areas below." },
     { icon: MessageSquare, title: "Order Updates", desc: "You'll receive order status updates over SMS at every step." },

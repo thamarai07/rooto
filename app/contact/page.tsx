@@ -406,7 +406,7 @@ export default function ContactPage() {
                 },
                 {
                   q: "How fresh are the fruits?",
-                  a: "All our fruits are sourced directly and delivered within 24 hours of harvest. We never compromise on freshness."
+                  a: "Every order is hand-picked and packed fresh, then delivered the morning after you order (order before 8 PM). If anything arrives damaged or spoiled, tell us within 24 hours and we'll replace it or refund it."
                 },
                 {
                   q: "Can I place a bulk order?",
